@@ -8,12 +8,11 @@
 
 1.  <span>[Charon](index.html)</span>
 2.  <span>[Documentation](65573.html)</span>
-3.  <span>[Additional features](1736720.html)</span>
-4.  <span>[Command Line Interface (CLI)](1277976.html)</span>
+3.  <span>[Basics](1736715.html)</span>
 
 </div>
 
-# <span id="title-text"> Generating source code (C\#) </span>
+# <span id="title-text"> Generating source code (С\#) </span>
 
 </div>
 
@@ -22,114 +21,23 @@
 <div class="page-metadata">
 
 Created by <span class="author"> Denis Zykov</span>, last modified on
-Apr 18, 2018
+Jun 30, 2017
 
 </div>
 
 <div id="main-content" class="wiki-content group">
 
-Generating source code to work wth game data.
+Game data editor can generate API for accessing game data. Currently
+only C\# is supported.
 
-<div class="code panel pdl" style="border-width: 1px;">
+# Option 1: Unity editor extension
 
-<div class="codeContent panelContent pdl">
-
-``` syntaxhighlighter-pre
-Charon.exe GENERATE CSHARPCODE --dataBase "c:\my app\gamedata.json" --namespace "MyGame.GameParameters" --output "c:\my app\gamedata.cs"
-```
-
-</div>
-
-</div>
-
-You can [save templates for code generation](1737056.html) for further
-editing and expansion. Code can be generated using this templates by
-Visual Studio, MonoDevelop or [stand-alone
-utility](https://www.nuget.org/packages/GameDevWare.TextTranform/).
-
-## Command parameters
-
-<div class="table-wrap">
-
-<table>
-<thead>
-<tr class="header">
-<th><p>Parameter</p></th>
-<th><p>Type</p></th>
-<th><p>Required</p></th>
-<th><p>Description</p></th>
-<th><p>Example</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><pre><code>dataBase</code></pre></td>
-<td><p>string</p></td>
-<td><p>yes</p></td>
-<td><p>Path to game data file. Use quotation marks if your path contains spaces.</p></td>
-<td><pre><code>&quot;c:\my app\gamedata.json&quot;
-
-/User/Data/gamedata.json</code></pre></td>
-</tr>
-<tr class="even">
-<td><pre><code>apiClassName</code></pre></td>
-<td><p>string</p></td>
-<td><p>no</p></td>
-<td><p>The name of the class providing access to the documents.<br />
-Default: GameData</p></td>
-<td><br />
-</td>
-</tr>
-<tr class="odd">
-<td><pre><code>documentClassName</code></pre></td>
-<td><p>string</p></td>
-<td><p>no</p></td>
-<td><p>Name of the base class for all entities.<br />
-Default: Document</p></td>
-<td><br />
-</td>
-</tr>
-<tr class="even">
-<td><pre><code>namespace</code></pre></td>
-<td><p>string</p></td>
-<td><p>no</p></td>
-<td><p>Namespace to contain new generated types.<br />
-Example: GameParameters</p></td>
-<td><br />
-</td>
-</tr>
-<tr class="odd">
-<td><pre><code>options</code></pre></td>
-<td><p>list:</p></td>
-<td><p>no</p></td>
-<td><p>Source code generation parameters (see below). Use space to separate multiple parameters.</p>
-<p>Default: HideReferences HideLocalizedStrings</p></td>
-<td><pre><code>LazyReferences HideReferences
-
-128 16 1024</code></pre></td>
-</tr>
-<tr class="even">
-<td><pre><code>output</code></pre></td>
-<td><p>file, err, null, out, url</p></td>
-<td><p>no</p></td>
-<td><p>Path to the file to which source code will be written. If the file exists, it will be overwritten. The directory must already exist. Alternatively, you can use output to <a href="https://en.wikipedia.org/wiki/Standard_streams#Standard_error_.28stderr.29" class="external-link">Standart Error</a>, <a href="https://en.wikipedia.org/wiki/Standard_streams#Standard_output_.28stdout.29" class="external-link">Standart Output</a>, <a href="https://en.wikipedia.org/wiki/Null_device" class="external-link">dev/null</a> &amp; <a href="1277976.html">URL</a>.</p>
-<p>Default: out.</p></td>
-<td><pre><code>&quot;c:\my app\gamedata.json&quot;
-/User/Data/gamedata.json
-http://example.com/gamedata.json</code></pre></td>
-</tr>
-<tr class="odd">
-<td><pre><code>outputEncoding</code></pre></td>
-<td><p>string</p></td>
-<td><p>no</p></td>
-<td><p><a href="http://www.iana.org/" class="external-link">IANA name</a> of the encoding to use when saving source code.</p>
-<p>Default: utf-8</p></td>
-<td><p>ascii</p></td>
-</tr>
-</tbody>
-</table>
-
-</div>
+1.  Launch Unity editor
+2.  Open **Project** window by using **Window** → **Project** menu
+3.  Select your game data file in **Project** window.
+4.  Open **Inspector** window by using **Window** → **Inspector** menu
+5.  In **Inspector** window: select **Code Generator → C Sharp**
+6.  Set up your code generation parameters.
 
 ## Source code generation parameters
 
@@ -138,89 +46,160 @@ http://example.com/gamedata.json</code></pre></td>
 <table>
 <thead>
 <tr class="header">
-<th><p>Parameter name</p></th>
-<th><p>Value</p></th>
+<th><p>Name</p></th>
+<th><p>Type</p></th>
 <th><p>Description</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><pre><code>LazyReferences</code></pre></td>
-<td><p>1</p></td>
-<td><p><a href="file:///C:/docs/pages/viewpage.action?pageId=1736850" class="external-link">Document references</a> will be used when they are first addressed instead of when initially loading game data.<br />
-This may slightly increase loading speed.</p></td>
+<td><p>Auto-Generation</p></td>
+<td><p>yes/no</p></td>
+<td><p>Automatic code generation when data file is changed.</p></td>
 </tr>
 <tr class="even">
-<td><pre><code>HideReferences</code></pre></td>
-<td><p>2</p></td>
-<td><p>Replace <a href="file:///C:/docs/pages/viewpage.action?pageId=1736850" class="external-link">document reference</a> properties with properties accessing the actual document.</p></td>
+<td><p>Generation Path</p></td>
+<td><p>path</p></td>
+<td><p>Path to the file which the code will be saved to. If the file exists, it will be overwritten. The folders must already exist.</p>
+<p>Example: Assets/Scripts/GameParams/gamedata.cs</p></td>
 </tr>
 <tr class="odd">
-<td><pre><code>HideLocalizedStrings</code></pre></td>
-<td><p>4</p></td>
-<td><p>Replace properties with <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1736833">localized string</a> dictionary with properties containing strings from <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1277980">selected localization</a>.</p></td>
+<td><p>API Class</p></td>
+<td><p>string</p></td>
+<td><p>The name of the class providing access to the documents.</p>
+<p>Default: GameData</p>
+<p>Example: CityOfWondersData</p></td>
 </tr>
 <tr class="even">
-<td><pre><code>SuppressDocumentClass</code></pre></td>
-<td><p>16</p></td>
-<td><p>Document class will not be generated.</p></td>
+<td><p>Document Class</p></td>
+<td><p>string</p></td>
+<td><p>Name of the base class for all entities.</p>
+<p>Default: Document</p>
+<p>Example: Record</p></td>
 </tr>
 <tr class="odd">
-<td><pre><code>SuppressApiClass</code></pre></td>
-<td><p>32</p></td>
-<td><p>API class will not be generated.</p></td>
+<td><p>Namespace</p></td>
+<td><p>string</p></td>
+<td><p>Namespace to contain new generated types.</p>
+<p>Example: Assets.Scripts.GameParams</p></td>
 </tr>
 <tr class="even">
-<td><pre><code>SuppressCollectionClass</code></pre></td>
-<td><p>32</p></td>
-<td><p>ReadOnlyList&lt;T&gt;, ReadOnlyDictionary&lt;Key, Value&gt; classes will not be generated.</p></td>
+<td><p>Line Endings</p></td>
+<td><p>Windows<br />
+Unix</p></td>
+<td><p>Type of <a href="https://en.wikipedia.org/wiki/Newline" class="external-link">EOL</a> characters in the generated file. Windows uses \r\n, while Unix uses \n.</p>
+<p>Default: Windows</p></td>
 </tr>
 <tr class="odd">
-<td><pre><code>SuppressLocalizedStringClass</code></pre></td>
-<td><p>128</p></td>
-<td><p>LocalizedString class will not be generated.</p></td>
+<td><p>Indentation</p></td>
+<td><p>Tab<br />
+TwoSpaces<br />
+FourSpaces</p></td>
+<td><p>Type of line indentation in the generated file.</p>
+<p>Default: Tab</p></td>
 </tr>
 <tr class="even">
-<td><pre><code>SuppressReferenceClass</code></pre></td>
-<td><p>256</p></td>
-<td><p>Reference&lt;T&gt; class will not be generated.</p></td>
-</tr>
-<tr class="odd">
-<td><pre><code>SuppressDataContractAttributes</code></pre></td>
-<td><p>512</p></td>
-<td><p><a href="https://msdn.microsoft.com/en-us/library/system.runtime.serialization.datacontractattribute%28v=vs.100%29.aspx" class="external-link">DataContract</a> and <a href="https://msdn.microsoft.com/en-us/library/system.runtime.serialization.datamemberattribute%28v=vs.110%29.aspx" class="external-link">DataMember</a> attributes will not be added to generated classes.</p></td>
-</tr>
-<tr class="even">
-<td><pre><code>DisableExpressions</code></pre></td>
-<td><p>1024</p></td>
-<td><p>Expression classes will not be generated and <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1736854">Formula</a> fields will not be parsed.</p></td>
-</tr>
-<tr class="odd">
-<td><pre><code>DisableJsonSerialization</code></pre></td>
-<td><p>2048</p></td>
-<td><p>JSON <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> deserialisation classes will not be generated.</p></td>
-</tr>
-<tr class="even">
-<td><pre><code>DisableBsonSerialization</code></pre></td>
-<td><p>4096</p></td>
-<td><p>BSON <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> deserialisation classes will not be generated.</p></td>
-</tr>
-<tr class="odd">
-<td><pre><code>DisableMessagePackSerialization</code></pre></td>
-<td><p>8192</p></td>
-<td><p>Message Pack <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> deserialisation classes will not be generated.</p></td>
-</tr>
-<tr class="even">
-<td><pre><code>DisableXmlSerialization</code></pre></td>
-<td><p>16384</p></td>
-<td><p>XML <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> deserialisation classes will not be generated.</p></td>
+<td><p>Options</p></td>
+<td><p>Flags</p></td>
+<td><p>Various flags affecting code generation (see below).</p></td>
 </tr>
 </tbody>
 </table>
 
 </div>
 
-## Related pages
+## Source code generation flags
+
+<div class="table-wrap">
+
+<table>
+<colgroup>
+<col style="width: 28%" />
+<col style="width: 71%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><p>Flag</p></th>
+<th><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><p>Lazy References</p></td>
+<td><p><a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1736850">Document references</a> will be used when they are first addressed instead of when initially loading game data.</p>
+<p>This may slightly increase loading speed.</p></td>
+</tr>
+<tr class="even">
+<td><p>Hide References</p></td>
+<td><p>Replace <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1736850">document reference</a> properties with <span class="inline-comment-marker" data-ref="699d4995-45a5-4556-8a20-2e4af3ef3784">properties</span> <span class="inline-comment-marker" data-ref="34d455d6-64f6-411c-9c56-bb7973ea8755">accessing the actual document</span>.</p>
+<p>Example:</p>
+<pre><code>Reference&lt;Character&gt; Actor  { get; } → Character Actor { get; }</code></pre></td>
+</tr>
+<tr class="odd">
+<td><p>Hide Localized Strings</p></td>
+<td><p>Replace <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1736833">localized string</a> properties <span class="inline-comment-marker" data-ref="c6fb8591-a5cd-4dd2-862c-71cdb1142952">with properties containing string from</span> <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1277980">selected localization</a>.</p>
+<p>Example:</p>
+<pre><code>LocalizedString Name { get; } → string Name { get; }</code></pre></td>
+</tr>
+<tr class="even">
+<td><p>Suppress Document Class</p></td>
+<td><p>Document class will not be generated.</p></td>
+</tr>
+<tr class="odd">
+<td><p>Suppress Api Class</p></td>
+<td><p>API class will not be generated.</p></td>
+</tr>
+<tr class="even">
+<td><p>Suppress Collection Class</p></td>
+<td><p>ReadOnlyList&lt;T&gt;, ReadOnlyDictionary&lt;Key, Value&gt; classes will not be generated.</p></td>
+</tr>
+<tr class="odd">
+<td><p>Suppress Localized String Class</p></td>
+<td><p>LocalizedString class will not be generated.</p></td>
+</tr>
+<tr class="even">
+<td><p>Suppress Reference Class</p></td>
+<td><p>Reference&lt;T&gt; class will not be generated.</p></td>
+</tr>
+<tr class="odd">
+<td><p>Suppress DataContract Attributes</p></td>
+<td><p><a href="https://msdn.microsoft.com/en-us/library/system.runtime.serialization.datacontractattribute%28v=vs.100%29.aspx" class="external-link">DataContract</a> and <a href="https://msdn.microsoft.com/en-us/library/system.runtime.serialization.datamemberattribute%28v=vs.110%29.aspx" class="external-link">DataMember</a> attributes will not be added to generated classes.</p></td>
+</tr>
+<tr class="even">
+<td><p>Disable Expressions</p></td>
+<td><p>Expression classes will not be generated and <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1736854">Formula</a> fields will not be parsed.</p></td>
+</tr>
+<tr class="odd">
+<td><p>Disable Json Serialization</p></td>
+<td><p>JSON <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> deserialization classes will not be generated.</p></td>
+</tr>
+<tr class="even">
+<td><p>Disable BSON Serialization</p></td>
+<td><p>BSON <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> deserialization classes will not be generated.</p></td>
+</tr>
+<tr class="odd">
+<td><p>Disable MessagePack Serialization</p></td>
+<td><p>Message Pack <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> deserialization classes will not be generated.</p></td>
+</tr>
+<tr class="even">
+<td><p>Disable XML Serialization</p></td>
+<td><p>XML <a href="https://gamedevware.com/docs/pages/viewpage.action?pageId=1737062">format</a> <span class="inline-comment-marker" data-ref="98658cfa-7c2a-479a-9e1b-4300549c2d4b">deserialization</span> classes will not be generated.</p></td>
+</tr>
+</tbody>
+</table>
+
+</div>
+
+# Option 2: Standalone application
+
+1.  Launch game data editor with [GENERATE
+    CSHARPCODE](https://gamedevware.com/docs/pages/viewpage.action?pageId=1737041)
+    and other parameters you want to use.
+2.  API source code file should be generated. If this doesn't happen,
+    check
+    [logs](https://gamedevware.com/docs/pages/viewpage.action?pageId=1277990).
+
+# Related pages
 
 <div class="error">
 
