@@ -1,5 +1,3 @@
-# Installation 
-
 ## Option 1: Installing Unity editor extension
 
 This option requires any web browser and [Unity](https://unity3d.com/).
