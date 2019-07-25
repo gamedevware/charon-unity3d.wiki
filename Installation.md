@@ -5,9 +5,9 @@
 This option requires any web browser and [Unity](https://unity3d.com/).
 
 1.  Install [required
-    software](https://gamedevware.com/docs/pages/viewpage.action?pageId=1277984)
+    software](Requirements)
     for your operating system
-2.  Make sure your Unity version is [compatible](1277984.html) (5.0 or
+2.  Make sure your Unity version is [compatible](Requirements) (5.0 or
     later)
 3.  Open your project in Unity editor
 4.  Open [Unity
