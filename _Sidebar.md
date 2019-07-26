@@ -9,7 +9,7 @@
 		  - [Text](Data%20Type%20Text)
 		  - [Localizable Text](Data%20Type%20Localizable%20Text)
 		  - [Logical](Data%20Type%20Logical)
-		  - [Integer Value](Data%20Type%20Integer)
+		  - [Integer](Data%20Type%20Integer)
 		  - [Number](Data%20Type%20Number)
 		  - [Date](Data%20Type%20Date)
 		  - [Time](Data%20Type%20Time)
