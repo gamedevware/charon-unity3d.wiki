@@ -7,7 +7,7 @@ Numerical value that may contain fractions.
 **Uniqueness:** May be checked for uniqueness.  
 **Size:** May be defined between 1-8 bytes. Maximum size is 8.
 
-###Additional information:
+### Additional information:
 
 When saving data as text, fractional part may be truncated.  
 A display and edit precision could be specified.
