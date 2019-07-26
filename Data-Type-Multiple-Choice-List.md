@@ -1,0 +1,21 @@
+A list of predefined elements, allowing for multiple choices. Is stored and treated as an [Integer](Data%20Type%20Integer).
+
+**Technical name:** Flags  
+**System number:** 19  
+**C\# type:** [Enum](https://msdn.microsoft.com/en-us/library/sbbt4032.aspx) will be generated  
+**Uniqueness:** May be checked for uniqueness.  
+**Size:** May be defined between 1-8 bytes. Maximum size is 8.  
+
+### Additional information:
+
+Lists must be set up via **Specifications** field.
+Example:
+
+![](attachments/1736843/1736883.png)
+
+### Type Name
+This is the name of the type being generated. Generated automatically if not explicitly assigned.
+
+Values from the **Name** column will be used as list keys, from **Value** column - as their corresponding values.
+
+![](attachments/1736843/1736884.png)
