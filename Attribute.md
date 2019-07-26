@@ -4,71 +4,18 @@ Attribute must have a Name and a [Data Type](Data%20Types).
 
 ## Attribute parameters
 
-<table>
-<thead>
-<tr>
-<th>Name</th>
-<th>Description</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Name</td>
-<td>Technical name. Used as class property name when source code is generated and column/field name when saving data to file.</td>
-<td>DamageReduction</td>
-</tr>
-<tr>
-<td>Display Name</td>
-<td>Text which is displayed as a form field name in the editor UI or the column name in the documents table.</td>
-<td>Damage Reduction</td>
-</tr>
-<tr>
-<td>Description</td>
-<td>Text which is displayed in the editor UI under the form field and is used as a comment when source code is generated.</td>
-<td>How much damage is reduced by the armor. Range from 0.0 (none) to 1.0 (all).</td>
-</tr>
-<tr>
-<td>Data Type</td>
-<td>Data type defines which values can be entered via the editor UI and what type class properties will have after source code generation.</td>
-<td>Number</td>
-</tr>
-<tr>
-<td>Reference Type</td>
-<td>[DocumentReferenceList](Data%20Type%20Document%20Reference%20List).</td>
-<td></td>
-</tr>
-<tr>
-<td>Default Value</td>
-<td>When new document is created the value is set to default. Also used when the element/field has no assigned value.</td>
-<td>0.0</td>
-</tr>
-<tr>
-<td>Uniqueness</td>
-<td>Uniqueness and uniqueness area for the attribute's value. Uniqueness may be enforced locally (within the document) or globally, among every document of this entity.</td>
-<td>None</td>
-</tr>
-<tr>
-<td>Requirement</td>
-<td>Restrictions for this attribute's value:<br />
-Not Default: may not be equal to its default value.<br />
-Not Empty: may not be empty</td>
-<td>Not Empty</td>
-</tr>
-<tr>
-<td>Size</td>
-<td>Some data types ([Number](Data%20Type%20Number), [Integer](Data%20Type%20Integer) and [Text](Data%20Type%20Text)) require a field size value.</td>
-<td>4</td>
-</tr>
-<tr>
-<td>Specifications</td>
-<td>Some data types ([Number](Data%20Type%20Number), [Single-choice List](Data%20Type%20Single%20Choice%20List), [Formula](Data%20Type%20Formula) ...) require additional settings and parameters. 
-Format: <a href="https://en.wikipedia.org/wiki/Query_string#cite_note-6" class="external-link">HTTP Query String</a>.</td>
-<td><br />
-</td>
-</tr>
-</tbody>
-</table>
+|Name|Description|Example|
+|---|---|---|
+|Name|Technical name. Used as class property name when source code is generated and column/field name when saving data to file.|DamageReduction|
+|Display Name|Text which is displayed as a form field name in the editor UI or the column name in the documents table.|Damage Reduction|
+|Description|Text which is displayed in the editor UI under the form field and is used as a comment when source code is generated.|How much damage is reduced by the armor. Range from 0.0 (none) to 1.0 (all).|
+|Data Type|Data type defines which values can be entered via the editor UI and what type class properties will have after source code generation.|Number|
+|Reference Type|Some data types require a reference to another entity: [Document](Data%20Type%20Document), [Document List](Data%20Type%20Document%20List), [Document Reference](Data%20Type%20Document%20Reference) and [Document Reference List](Data%20Type%20Document%20Reference%20List).||
+|Default Value|When new document is created the value is set to default. Also used when the element/field has no assigned value.|0.0|
+|Uniqueness|Uniqueness and uniqueness area for the attribute's value. Uniqueness may be enforced locally (within the document) or globally, among every document of this entity.|None|
+|Requirement|Restrictions for this attribute's value: Not Default - may not be equal to its default value. Not Empty - may not be empty|Not Empty|
+|Size|Some data types ([Number](Data%20Type%20Number), [Integer](Data%20Type%20Integer) and [Text](Data%20Type%20Text)) require a field size value.|4|
+|Specifications|Some data types ([Number](Data%20Type%20Number), [Single-choice List](Data%20Type%20Single%20Choice%20List), [Formula](Data%20Type%20Formula) ...) require additional settings and parameters. Format: [HTTP Query String](https://en.wikipedia.org/wiki/Query_string#cite_note-6).||
 
 
 # Naming restrictions
