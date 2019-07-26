@@ -1,4 +1,4 @@
-Logical (boolean) type data may mave one of the two possible values (true or false).
+Logical (boolean) type data may have one of the two possible values (true or false).
 
 **Technical name:** Logical  
 **System number:** 2  
