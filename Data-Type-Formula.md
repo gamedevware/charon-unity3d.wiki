@@ -9,7 +9,7 @@ A C\# formula which can be executed within the game.
 
 ### Additional information:
 
-Function must be set up via **Specifications**
+Signature must be set up via **Specifications**
 field.
 
 ![](attachments/1736854/1736898.png)
