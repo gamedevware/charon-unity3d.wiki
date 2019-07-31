@@ -1,5 +1,5 @@
 Game data editor supports storing text data in multiple languages by
-using [Localizable text](1736833.html) attributes.
+using [Localizable text](Data%20Type%20Localizable%20Text) attributes.
 
 You can set up your language list in *Project Settings*.
 
@@ -9,7 +9,7 @@ localization or editing):
   - You can export all localizable text data as
     [XLSX](https://en.wikipedia.org/wiki/Office_Open_XML) spreadsheet
   - You can use special localization format
-    [XLIFF](https://en.wikipedia.org/wiki/XLIFF) (XML Localisation
+    [XLIFF](https://en.wikipedia.org/wiki/XLIFF) (XML Localization
     Interchange File Format)
 
 # Export to XLSX
