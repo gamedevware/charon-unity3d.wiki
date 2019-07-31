@@ -1,0 +1,4 @@
+  - [Reporting Issues](Reporting%20Issues)
+  - [Working with Logs](Working%20with%20Logs)
+  - [Release List](Release%20List)
+  - [Resetting User Preferences](Resetting%20User%20Preferences)
