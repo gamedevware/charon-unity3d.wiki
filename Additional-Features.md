@@ -1,0 +1,3 @@
+  - [Command Line Interface (CLI)](Command%20Line%20Interface%20CLI)
+  - [Game Data Localization](Game%20Data%20Localization)
+  - [Supported Data Formats](Supported%20Data%20Formats)
