@@ -54,17 +54,17 @@ Description: Flag, indicating that all user preferences must be reset on launch.
 Variable: **CHARON_APP_DATA**    
 Type: directory    
 Description: Overrides path to user settings and logs. Default:    
-Windows: C:\Users\&lt;user&gt;\AppData\Roaming\Charon\    
-OSx: /Users/&lt;user&gt;/.config/Charon    
-Linux: /home/&lt;user&gt;/.config/Charon    
+Windows: C:\Users\[user]\AppData\Roaming\Charon\    
+OSx: /Users/[user]/.config/Charon    
+Linux: /home/[user]/.config/Charon    
 
 Variable: **CHARON_SERVER**    
 Type: URL    
-Description: Overrides version update server URL.    
+Description: Overrides server URL. (not used currently)
 
 Variable: **CHARON_LANGUAGE**    
 Type: string    
-Description: Overrides UI language selection.    
+Description: Overrides UI language selection. (not used currently)
 
 # URL input/output parameters
 
