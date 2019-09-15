@@ -68,10 +68,9 @@ Description: Overrides UI language selection.
 
 # URL input/output parameters
 
-Some command
+Some command accept 
 [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier) as
-input/output parameter. Table below show behavior of URL parameters for
-difference schemes:
+input/output parameter. Table below show supported URL schemes:
 
 | Scheme    | Input parameter             | Output parameter                                        |
 | --------- | --------------------------- | ------------------------------------------------------- |
