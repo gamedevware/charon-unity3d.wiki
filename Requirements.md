@@ -45,7 +45,7 @@ Additional information about using Mono:
 
 ```
 mono.exe "<path-to-charon>/Charon.exe" SERVE --dataBase "<path-to-gamedata>/gamedata.json" --port 43210 --launchDefaultBrowser
-# common path to mono.exe is "C:\mono\bin" либо "C:\Program Files (x86)\Mono\bin"
+# common path to mono.exe is "C:\mono\bin" or "C:\Program Files (x86)\Mono\bin"
 ```
 
 **Running with .NET**
