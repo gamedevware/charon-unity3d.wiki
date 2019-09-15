@@ -54,7 +54,7 @@ Description: Flag, indicating that all user preferences must be reset on launch.
 Variable: **CHARON_APP_DATA**    
 Type: directory    
 Description: Overrides path to user settings and logs. Default:    
-Windows: C:\Users\[user]\AppData\Roaming\Charon\    
+Windows: C:\\Users\\[user]\\AppData\\Roaming\\Charon\\    
 OSx: /Users/[user]/.config/Charon    
 Linux: /home/[user]/.config/Charon    
 
