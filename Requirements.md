@@ -4,8 +4,8 @@ for compatibility with Mono 4.6.
 It requires only a .NET runtime (or Mono), and OS access rights:
 
   - [non-sandboxed environment](https://msdn.microsoft.com/en-us/library/5ba4k1c5\(v=vs.110\).aspx)
-    for .NET (for example, launching from network folder will cause
-    performance issues).
+    for .NET (for example, launching from network share will cause
+    security-related errors).
   - read/write access to a file specified in a *dataBase* parameter.
   - read/write access to *%APPDATA%/Charon* (Windows) and
     *\~/Library/Application Support/Charon* (OSX).
@@ -14,7 +14,7 @@ It requires only a .NET runtime (or Mono), and OS access rights:
 
 # Unity
 
-To use the Unity asset <span>you need Unity version 5.4 or later. You
+To use the Unity asset you need Unity version 5.4 or later. You
 can download
 [asset](https://www.assetstore.unity3d.com/#!/content/95117) from Asset
 Store.  
@@ -28,9 +28,9 @@ You can examine your current .NET Framework or Mono version by selecting
 
 # Windows
 
-*Charon*<span>, both standalone and Unity asset, requires </span>[.NET
-Framework 4.5](https://www.microsoft.com/en-US/download/details.aspx?id=30653)<span>
-or later to run.</span>
+*Charon*, both standalone and Unity asset, requires [.NET
+Framework 4.5](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
+or later to run.
 
 You can also use
 [Mono 4.6](http://www.mono-project.com/download/#download-win) or later.
@@ -73,9 +73,9 @@ to run.  Additional information about using Mono:
 
 # Linux
 
-Standalone version of *Charon*<span> requires
-</span>[Mono 4.6](http://www.mono-project.com/download/#download-win)<span>
-or later to run.  Additional information about using Mono:</span>
+Standalone version of *Charon* requires
+[Mono 4.6](http://www.mono-project.com/download/#download-win)
+or later to run.  Additional information about using Mono:
 
   - [Install Mono on
     Linux](http://www.mono-project.com/docs/getting-started/install/linux/)
