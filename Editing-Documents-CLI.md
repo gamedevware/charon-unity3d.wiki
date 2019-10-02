@@ -28,13 +28,13 @@ Example: Character
 
 ### --id
 Type: string
-Description: ID of a document being edited. Overrides ID provided by input data.    
+Description: ID of a document being updated. Overrides ID provided by input data.    
 Example: Jumbo  
 
   
 ### --input (required)  
 Type: File | in | URL  
-Description: Path to a file with data to import. Alternatively, you can use [Standart Input](https://en.wikipedia.org/wiki/Standard_streams#Standard_input_.28stdin.29) or URL.  
+Description: Path to a file with document being updated. Alternatively, you can use [Standart Input](https://en.wikipedia.org/wiki/Standard_streams#Standard_input_.28stdin.29) or URL.  
 Example: 
 ```
 "c:\my app\input.json"
