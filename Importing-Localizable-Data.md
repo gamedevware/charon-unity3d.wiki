@@ -1,4 +1,4 @@
-### DATA I18N IMPORT
+## DATA I18N IMPORT
 
 Importing localizable game data from a specified file.
 
