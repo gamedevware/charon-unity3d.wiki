@@ -1,4 +1,6 @@
-Checking game data for errors
+## DATA VALIDATE
+
+Checking game data for errors.
 
 ```
 Charon.exe DATA VALIDATE --dataBase c:\myapp\gamedata.json --validationOptions FixErrors --output "c:\my app\report.json" --outputFormat json
