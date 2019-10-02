@@ -55,7 +55,7 @@ Description ![LocalizedText]
   
 ### --languages  
 Type: List of strings  
-Description: List of languages to export. By default [language english name](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo.englishname?view=netframework-4.8) is used.
+Description: List of languages to export. [Language's english name](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo.englishname?view=netframework-4.8) is used.
 * Use space to separate multiple languages
 * You can use wildcards (\*) in the beginning and in the end of names.
 * You can use LCID or [CultureInfo.Name](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo.name?view=netframework-4.8) in \{\} instead of name.
