@@ -103,7 +103,10 @@ See [Supported Data Formats](Supported%20Data%20Formats) for more information.
 ### --mode  
 Type: Default | Publication | Localization | Extraction  
 Description: Behavior on export  
-* Default - export all related data without any modification. This mode always export valid graph of documents with broken references.
-* Publication - exporting only 'published' data ([IsPublished](Attribute#ispublished-attribute) = true).
-* Localization - export only [Localizable Text](Data%20Type%20Localizable%20Text) attributes and only in specified languages. Graph behaviour same as Extraction.
-* Extraction - export only selected entities without any related data. This mode could export broken graph of documents so *SafeUpdate* import mode is recommended.  
+
+| Mode         | Description                                                                                                                                          |
+|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Default      | Export all related data without any modification. This mode always export valid graph of documents with broken references.                           |
+| Publication  | Export only 'published' data ([IsPublished](Attribute#ispublished-attribute) = true).                                                                |
+| Localization | Export only [Localizable Text](Data%20Type%20Localizable%20Text) attributes and only in specified languages. Graph behaviour same as Extraction.     |
+| Extraction   | Export only selected entities without any related data. This mode could export broken graph of documents so *SafeUpdate* import mode is recommended. |
