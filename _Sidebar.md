@@ -39,7 +39,7 @@
 	  - [Generating Source Code (C\#)](Generating%20Source%20Code%20C%23%20CLI)
 	  - [Exporting Code Generation Templates](Exporting%20Code%20Generation%20Templates)
 	  - [Creating Documents](Creating%20Documents)
-	  - [Editing Documents](Editing%20Documents)
+	  - [Editing Documents](Editing%20Documents%20CLI)
 	  - [Deleting Documents](Deleting%20Documents)
 	  - [Finding Documents](Finding%20Documents)
 	  - [Checking Game Data File Version](Checking%20Game%20Data%20File%20Version)
