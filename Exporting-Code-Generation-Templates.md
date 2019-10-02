@@ -1,4 +1,4 @@
-### GENERATE TEMPLATES
+## GENERATE TEMPLATES
 
 Exporting code generation templates to a specified directory.
 
