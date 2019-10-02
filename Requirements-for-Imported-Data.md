@@ -2,7 +2,7 @@
 
 JSON, BSON, XML and Message Pack-format data must have be structured in one of the following ways:
 
-### Export command result
+### Game data file structure
 
 This structure mirrors data storage format.
 
@@ -20,7 +20,7 @@ Object
 EndOfObject
 ```
 
-### Document collection list
+### Document collection
 
 ```
 Object
