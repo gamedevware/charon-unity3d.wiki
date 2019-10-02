@@ -1,4 +1,4 @@
-### DATA BACKUP
+## DATA BACKUP
 
 Backing up game data to a specified file. Can be used to convert files
 to different format.
