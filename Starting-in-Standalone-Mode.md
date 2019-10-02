@@ -1,4 +1,4 @@
-# SERVE
+## SERVE
 
 Used to start data editor in standalone mode.
 
