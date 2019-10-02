@@ -50,10 +50,10 @@ http://example.com/input.json
 ```
 
 ### --inputFormat  
-Type: json | bson | msgpack | xml | xlsx  
+Type: auto | json | bson | msgpack | xml | xlsx  
 Description: Format to use when saving game data.   
 See [Supported Data Formats](Supported%20Data%20Formats) for more information.  
-Default Value: json  
+Default Value: auto  
   
 ### --inputFormattingOptions  
 Type: List of strings  
