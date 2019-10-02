@@ -36,7 +36,7 @@
 	  - [Backing Up](Backing%20Up)
 	  - [Restoring from Backup](Restoring%20from%20Backup)
 	  - [Checking for Errors](Checking%20for%20Errors)
-	  - [Generating Source Code (C\#)](Generating%20Source%20Code%20C%23)
+	  - [Generating Source Code (C\#)](Generating%20Source%20Code%20C%23%20CLI)
 	  - [Exporting Code Generation Templates](Exporting%20Code%20Generation%20Templates)
 	  - [Creating Documents](Creating%20Documents)
 	  - [Editing Documents](Editing%20Documents)
