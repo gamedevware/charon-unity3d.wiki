@@ -13,7 +13,7 @@ Object
             Object
                 "Id": 1
                 "<Attribute>": <Value>
-				...
+		...
             EndOfObject
         EndOfArray
     EndOfObject
@@ -28,7 +28,7 @@ Object
         Object
             "Id": 1
             "<Attribute>": <Value>
-			...
+            ...
         EndOfObject
     EndOfArray
 EndOfObject
@@ -45,7 +45,7 @@ Array
     Object
         "Id": 1
         "<Attribute>": <Value>
-		...
+	...
     EndOfObject
 EndOfArray
 ```
@@ -59,6 +59,6 @@ Since it is impossible to heuristically guess right entity,
 Object
     "Id": 1
     "<Attribute>": <Value>
-	...
+    ...
 EndOfObject
 ```
