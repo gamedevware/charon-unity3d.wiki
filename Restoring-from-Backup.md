@@ -1,4 +1,4 @@
-### DATA RESTORE
+## DATA RESTORE
 
 Restoring game data from a specified back-up file.
 
