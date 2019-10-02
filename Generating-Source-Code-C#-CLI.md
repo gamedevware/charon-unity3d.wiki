@@ -1,4 +1,4 @@
-### GENERATE CSHARPCODE
+## GENERATE CSHARPCODE
 
 Generating source code to work wth game data.
 
