@@ -19,12 +19,12 @@ Example:
   
 ### --entity (required)  
 Type: string
-Description: Name or identifier of a parent entity for the new document.  
+Description: Name or identifier of an entity for the new document.  
 Example: Character  
   
 ### --input (required)  
 Type: File | in | URL  
-Description: Path to a file with data to import. Alternatively, you can use [Standart Input](https://en.wikipedia.org/wiki/Standard_streams#Standard_input_.28stdin.29) or URL.  
+Description: Path to a file with document being created. Alternatively, you can use [Standart Input](https://en.wikipedia.org/wiki/Standard_streams#Standard_input_.28stdin.29) or URL.  
 Example: 
 ```
 "c:\my app\input.json"
