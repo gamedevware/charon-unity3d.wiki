@@ -35,6 +35,16 @@ Some commands will work without a value (e.g. flag)
 Charon.exe COMMAND --allHandsOnDeck
 ```
 
+# Help
+To display list of available commands type `HELP` command.
+```
+Charon.exe HELP
+```
+To display description of command type `HELP [command name]`
+```
+Charon.exe HELP SERVE
+```
+
 # Standard parameters
 
 Parameter: **--verbose**    
