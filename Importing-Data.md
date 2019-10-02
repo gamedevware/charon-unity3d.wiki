@@ -1,4 +1,4 @@
-### DATA IMPORT
+## DATA IMPORT
 
 Importing game data from a specified file. Data must meet the [Requirements for Imported Data](Requirements%20for%20Imported%20Data).
 
