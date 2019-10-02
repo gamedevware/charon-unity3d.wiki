@@ -10,7 +10,11 @@ Charon.exe DATA EXPORT --dataBase c:\myapp\gamedata.json --entities Character It
 ### --dataBase (required)  
 Type: string  
 Description: Path to game data file. Use quotation marks if your path contains spaces.  
-Example: &quot;c:\my app\gamedata.json&quot;  
+Example: 
+```
+"c:\my app\gamedata.json" 
+/User/Data/gamedata.json
+```
   
 ### --entities
 Type: List of strings  
