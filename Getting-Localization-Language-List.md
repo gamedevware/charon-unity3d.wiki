@@ -1,4 +1,4 @@
-### DATA I18N LANGUAGES
+## DATA I18N LANGUAGES
 
 Getting a list of supported localizations. Source language always shows
 up first in the list.
