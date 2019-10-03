@@ -1,7 +1,13 @@
+# How to report issue or suggestion
+
 If you want to report a bug or simply have something to tell us, you can
 send us a message from the editor.
 
-# Option 1: Unity editor extension
+## Option 1: Submitting via GitHub
+
+Report directly into [Issues](https://github.com/deniszykov/charon-unity3d/issues) tab of this repository.
+
+## Option 2: Unity editor extension
 
 Select **Tools → Charon → Troubleshooting → Report Issue**.
 
@@ -16,7 +22,7 @@ Attach any files you consider relevant
 
 Click **Send**
 
-# Option 2: Standalone application
+# Option 3: Standalone application
 
 To send us a message you should use a [command line](Command%20Line%20Interface%20CLI)
 command:
