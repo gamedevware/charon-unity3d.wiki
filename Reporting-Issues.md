@@ -22,7 +22,7 @@ Attach any files you consider relevant
 
 Click **Send**
 
-# Option 3: Standalone application
+## Option 3: Standalone application
 
 To send us a message you should use a [command line](Command%20Line%20Interface%20CLI)
 command:
