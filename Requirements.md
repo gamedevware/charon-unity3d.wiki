@@ -1,5 +1,5 @@
 *Charon* is a .NET application built for .NET Framework 4.5 and tested
-for compatibility with Mono 4.6.
+for compatibility with Mono 4.8.1.
 
 It requires only a .NET runtime (or Mono), and OS access rights:
 
@@ -23,7 +23,7 @@ Depending on your OS (look below), you might also need to install .NET
 Framework or Mono.
 
 You can examine your current .NET Framework or Mono version by selecting
-**Tools** → **Charon **→ **Troubleshooting** → **Check Runtime Version
+**Tools** → **Charon** → **Troubleshooting** → **Check Runtime Version
 ...** in Unity menu.
 
 # Windows
@@ -33,7 +33,7 @@ Framework 4.5](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
 or later to run.
 
 You can also use
-[Mono 4.6](http://www.mono-project.com/download/#download-win) or later.
+[Mono](http://www.mono-project.com/download/#download-win) **4.8.1** or later.
 Additional information about using Mono:
 
   - [Install Mono on
@@ -57,8 +57,8 @@ mono.exe "<path-to-charon>/Charon.exe" SERVE --dataBase "<path-to-gamedata>/game
 # Mac OS X
 
 *Charon*, both standalone and Unity asset, requires
-[Mono 4.6](http://www.mono-project.com/download/#download-win) or later
-to run.  Additional information about using Mono:
+[Mono](https://www.mono-project.com/download/stable/#download-mac) version between [4.8.1](https://download.mono-project.com/archive/4.8.1/macos-10-universal/MonoFramework-MDK-4.8.1.macos10.xamarin.universal.pkg) and [5.20](https://download.mono-project.com/archive/5.20.0/macos-10-universal/MonoFramework-MDK-5.20.0.244.macos10.xamarin.universal.pkg)
+to run. Additional information about using Mono:
 
   - [Install Mono on Mac OS
     X](http://www.mono-project.com/docs/getting-started/install/mac/)
@@ -74,8 +74,8 @@ to run.  Additional information about using Mono:
 # Linux
 
 Standalone version of *Charon* requires
-[Mono 4.6](http://www.mono-project.com/download/#download-win)
-or later to run.  Additional information about using Mono:
+[Mono](https://www.mono-project.com/download/stable/#download-lin) version between **4.8.1**
+and **5.20** to run.  Additional information about using Mono:
 
   - [Install Mono on
     Linux](http://www.mono-project.com/docs/getting-started/install/linux/)
