@@ -24,8 +24,8 @@ Install process for the standalone version requires modern web browser
 1.  Install [required
     software](Requirements)
     for your operating system
-2.  [Download](https://www.nuget.org/packages/GameDevWare.Charon/)
-    latest application release
+2.  [Download](https://www.nuget.org/api/v2/package/GameDevWare.Charon/)
+    latest application release [[All Versions](https://www.nuget.org/packages/GameDevWare.Charon/)]
 3.  Unpack the archive into an empty directory
 4.  Make sure OS has the necessary rights to related directories and
     resources (see
