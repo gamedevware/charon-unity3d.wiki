@@ -41,8 +41,9 @@ MIME type:
 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet  
 Options:
 
-  - embedObjects - store embedded objects as JSON.
-  - embedLocStrings - store localization strings as JSON.
+  - embedObjects - store embedded documents as JSON formatted objects.
+  - embedLocStrings - store localization strings as JSON formatted objects.
+  - csExpressions - store formulas as C# expressions instead of JSON formatted ASTs.
 
 ## XLIFF
 
