@@ -9,7 +9,7 @@ This option requires any web browser and [Unity](https://unity3d.com/).
     later)
 3.  Open your project in Unity editor
 4.  Open [Unity
-    asset](https://www.assetstore.unity3d.com/#!/content/95117) page in
+    asset](https://assetstore.unity.com/packages/tools/visual-scripting/game-data-editor-charon-95117) page in
     your web browser
 5.  Click 'Open in Unity' on the asset pate
 6.  Follow Unity instructions to add selected asset to your project
