@@ -41,6 +41,8 @@ If 'Id Generator' value is set to anything other than 'None', 'Id' will be gener
 
 'Id' may not be edited or deleted after the entity is created.
 
+The value of 'Id' could be only Latin characters and underscore symbol '_'. If you need arbitrary texts in 'Id' consider using attribute with collection-wide 'Uniqueness'.
+
 # IsPublished Attribute
 
 'IsPublished' is used to separate unpublished content from already
