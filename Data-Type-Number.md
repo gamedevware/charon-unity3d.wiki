@@ -5,7 +5,8 @@ Numerical value that may contain fractions.
 **C\# type:** Single / Double specs.
 [IEEE\_754](https://en.wikipedia.org/wiki/IEEE_754)  
 **Uniqueness:** May be checked for uniqueness.  
-**Size:** May be defined between 1-8 bytes. Maximum size is 8.
+**Size:** May be defined between 1-8 bytes. Maximum size is 8.  
+**Default Value:** 0
 
 ### Additional information:
 
