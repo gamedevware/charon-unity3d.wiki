@@ -5,6 +5,7 @@ A length of time.
 **C\# type:** TimeSpan  
 **Uniqueness:** May NOT be checked for uniqueness.  
 **Size:** Fixed size: 8 bytes of memory.  
+**Default Value:** 00:00:00  
 **Formatting:** Formatted as [TimeSpan](https://msdn.microsoft.com/en-us/library/ee372286\(v=vs.110\).aspx#Anchor_0) (.NET).
 
 | Option     | Example     | Value                                                  |
