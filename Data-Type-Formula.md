@@ -5,7 +5,7 @@ A C\# formula which can be executed within the game.
 **C\# type:** special class will be generated. **UnboundExpression** class is used If the formula isn't set up via **Specifications:**.  
 **Uniqueness:** May NOT be checked for uniqueness.  
 **Size:** Not applicable.  
-
+**Default Value:** *can't have default value*  
 
 ### Additional information:
 
