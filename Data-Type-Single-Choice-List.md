@@ -7,6 +7,7 @@ A list of predefined elements, allowing for a single choice only. Is stored and 
 will be generated  
 **Uniqueness:** May be checked for uniqueness.  
 **Size:** May be defined between 1-8 bytes. Maximum size is 8.  
+**Default Value:** 0 (or equivalent pick value)  
 
 ### Additional information:
 
