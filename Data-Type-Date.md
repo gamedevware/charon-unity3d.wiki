@@ -5,7 +5,7 @@ Gregorian calendar date (and time).
 **C\# type:** DateTime  
 **Uniqueness:** May NOT be checked for uniqueness.  
 **Size:** Fixed size: 8 bytes of memory.  
-**Default Value:** 0/0/0000
+**Default Value:** 1/1/1970
 
 ### Additional information:
 
