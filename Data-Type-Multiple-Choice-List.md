@@ -5,6 +5,7 @@ A list of predefined elements, allowing for multiple choices. Is stored and trea
 **C\# type:** [Enum](https://msdn.microsoft.com/en-us/library/sbbt4032.aspx) will be generated  
 **Uniqueness:** May be checked for uniqueness.  
 **Size:** May be defined between 1-8 bytes. Maximum size is 8.  
+**Default Value:** 0 (or equivalent pick value)  
 
 ### Additional information:
 
