@@ -4,7 +4,8 @@ An embedded [document](Document).
 **System number:** 22  
 **C\# type:** a class will be generated for this document type  
 **Uniqueness:** May NOT be checked for uniqueness.  
-**Size:** Not applicable.
+**Size:** Not applicable.  
+**Default Value:** *can't have default value*
 
 ### Additional information:
 
