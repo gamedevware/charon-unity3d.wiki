@@ -1,8 +1,7 @@
-The editor structures data as documents consisting of elements, each
-having a name and a value. Values can be either numerical or string.
-Other documents maybe be used as values as well.
+The editor structures data as documents consisting of pairs, each pair has a name and a value. Values can be either numerical or string.
+Other documents may be used as values as well.
 
-Each document's structure an purpose are described by another special
+Each document's structure is described by another special
 document called
 [Entity](Entity).
 Each entity consists of
