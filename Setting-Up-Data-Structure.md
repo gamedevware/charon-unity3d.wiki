@@ -59,7 +59,7 @@ Still, there are some limitations:
 
 ## Deleting
 
-You can delete an entity if it isn't being linked to other entities by
+You can delete an entity if it isn't linked to other entities by
 [Document](Data%20Type%20Document),
 [DocumentList](Data%20Type%20Document%20List),
 [Document Reference](Data%20Type%20Document%20Reference),
@@ -78,6 +78,6 @@ You can delete an entity if it isn't being linked to other entities by
 The following entities belong to the system and can be neither edited
 nor deleted:
 
-  - Entity
-  - Attribute
-  - ProjectSettings
+  - Entity,
+  - Attribute,
+  - ProjectSettings.
