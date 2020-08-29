@@ -13,7 +13,7 @@ reload your editor page each time metadata changes (we will fix this in
 the following updates).
 
 For example: if you need to store information about game characters, you
-create [an entity](Entity).
+create [an entity](Entity)
 named **Character** and use attributes **Name**, **Gender** to describe
 which parameters your characters will have.
 
