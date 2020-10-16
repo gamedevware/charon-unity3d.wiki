@@ -4,7 +4,7 @@ A length of time.
 **System number:** 8  
 **C\# type:** TimeSpan  
 **Uniqueness:** May NOT be checked for uniqueness.  
-**Size:** Fixed size: 8 bytes of memory.  
+**Size:** Not applicable.  
 **Default Value:** 00:00:00  
 **Formatting:** Formatted as [TimeSpan](https://msdn.microsoft.com/en-us/library/ee372286\(v=vs.110\).aspx#Anchor_0) (.NET).
 
