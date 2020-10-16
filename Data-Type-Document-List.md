@@ -5,7 +5,7 @@ DocumentList
 **System number:** 23  
 **C\# type:** a class will be generated for the document type  
 **Uniqueness:** May NOT be checked for uniqueness.  
-**Size:** Limits collection size. 0 - no limit, X - maximum size.  
+**Size:** Maximum items in collection. 0 - no limit.  
 **Default Value:** *null*  
 
 ### Additional information:
