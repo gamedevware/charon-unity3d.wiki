@@ -2,7 +2,7 @@ A C\# formula which can be executed within the game.
 
 **Technical name:** Formula  
 **System number:** 35  
-**C\# type:** special class will be generated. **UnboundExpression** class is used If the formula isn't set up via **Specifications:**.  
+**C\# type:** special class will be generated. An *UnboundExpression* class is used If the formula isn't set up via *Specifications*.  
 **Uniqueness:** May NOT be checked for uniqueness.  
 **Size:** Not applicable.  
 **Default Value:** *null*  
