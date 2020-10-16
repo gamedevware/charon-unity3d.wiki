@@ -3,8 +3,8 @@ Text that cannot be localized.
 **Technical name:** Text  
 **System number:** 0  
 **C\# type:** String  
-**Uniqueness:** May be checked for uniqueness (case sensitive for uniqueness purposes).
-**Size:** maximum memory size in bytes. Currently unused.  
+**Uniqueness:** May be checked for uniqueness (case sensitive for uniqueness purposes).  
+**Size:** maximum text size in characters.  
 **Default Value:** "" *(empty string)*  
 
 ### Additional information:
