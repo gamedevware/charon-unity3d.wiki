@@ -6,7 +6,7 @@ DocumentList
 **C\# type:** a class will be generated for the document type  
 **Uniqueness:** May NOT be checked for uniqueness.  
 **Size:** Not applicable.  
-**Default Value:** *can't have default value*  
+**Default Value:** *null*  
 
 ### Additional information:
 
