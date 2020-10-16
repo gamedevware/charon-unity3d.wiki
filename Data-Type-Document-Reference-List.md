@@ -2,9 +2,9 @@ A list of references to pre-existing documents.
 
 **Technical name:** ReferenceList  
 **System number:** 29  
-**C\# type:**  typed reference to the document's instance list  
+**C\# type:**  Typed reference to the document's instance list  
 **Uniqueness:** May NOT be checked for uniqueness.  
-**Size:** Not applicable.  
+**Size:** Limits collection size. 0 - no limit, X - maximum size.  
 **Default Value:** *null*  
 
 
