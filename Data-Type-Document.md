@@ -10,4 +10,4 @@ An embedded [document](Document).
 ### Additional information:
 
 Embedded documents are considered to be a part of their
-parent document and are deleted with it.
+parent and are deleted with it.
