@@ -4,7 +4,7 @@ Gregorian calendar date (and time).
 **System number:** 9  
 **C\# type:** DateTime  
 **Uniqueness:** May NOT be checked for uniqueness.  
-**Size:** Fixed size: 8 bytes of memory.  
+**Size:** Not applicable.  
 **Default Value:** 1/1/1970
 
 ### Additional information:
