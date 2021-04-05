@@ -21,4 +21,6 @@ Values from the **Name** column will be used as list keys, from **Value** column
 
 **Name** can contain only alphanumeric characters and 'underscore' symbol (though it cannot begin with a number or an underscore).
 
+**Name** must contain at least two characters.
+
 ![](attachments/1736843/1736884.png)
