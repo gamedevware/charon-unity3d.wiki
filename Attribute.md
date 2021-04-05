@@ -54,4 +54,4 @@ validation.
 When creating 'IsPublished' you only need to assign a Name to the
 attribute; the rest will be filled in automatically.
 
-'IsPublished' may not be changed after the entity is created.
+'IsPublished' attribute can't be changed after being created.
