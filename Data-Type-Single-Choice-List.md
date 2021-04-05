@@ -21,4 +21,6 @@ This is the name of the type being generated. Generated automatically if not ex
 
 Values from the **Name** column will be used as list keys, from **Value** column - as their corresponding values.
 
+**Name** can contain only alphanumeric characters and 'underscore' symbol (though it cannot begin with a number or an underscore).
+
 ![](attachments/1736841/1736877.png)
